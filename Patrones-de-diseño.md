@@ -756,7 +756,9 @@ namespace RefactoringGuru.DesignPatterns.ChainOfResponsibility.Conceptual
 ```
 ### Video expicando 3 patrones implementados
 
-[https://vimeo.com/507808907](video)
+https://vimeo.com/507808907
+
+
 
 
 
