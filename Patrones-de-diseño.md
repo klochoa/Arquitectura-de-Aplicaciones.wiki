@@ -754,6 +754,16 @@ namespace RefactoringGuru.DesignPatterns.ChainOfResponsibility.Conceptual
     }
 }
 ```
+
+### Bibliografia
+
+- https://refactoring.guru/es/design-patterns/abstract-factory/python/example
+- https://refactoring.guru/es/design-patterns/singleton/ruby/example
+- https://refactoring.guru/es/design-patterns/ruby
+- https://profile.es/blog/patrones-de-diseno-de-software/
+- https://refactoring.guru/es/design-patterns/composite
+- https://refactoring.guru/es/design-patterns/chain-of-responsibility/csharp/example
+
 ### Video expicando 3 patrones implementados
 
 https://vimeo.com/507808907
